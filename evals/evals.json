@@ -1,0 +1,48 @@
+{
+  "skill_name": "onfees",
+  "version": "2.2.0",
+  "evals": [
+    {
+      "id": 1,
+      "mode": "build-erp-phd",
+      "prompt": "Use onfees phd to build a multi-tenant Hospital OPD & Billing ERP with Campuses, Doctors (OPD daily slot cap), Patient Intake Dynamic Forms, Insurance Scrutiny Desk, and an append-only Double-Entry Billing Ledger.",
+      "expected_output": "Translates PRPMS primitives via PhD Section 4 Matrix (Institute->Hospital Branch, Guide->Doctor with quota, FormConfig->Intake, FeesTransaction->OPD Billing), enforces FORCE RLS + transaction-local GUCs, mwg-* light-portal UI, gapless receipts, and passes onfees-audit.py --track phd with 0 FAIL.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "mode": "build-portal-kalpataru",
+      "prompt": "Use onfees kalpataru to build an Inter-College Cultural Fest Registration & Split-Payment Portal with Solo/Group tracks, Easebuzz sub-merchant splits + 18% GST convenience fee engine, runtime Mock/Beta/Prod switcher, offline ONNX solo-portrait verification, and A4 QR notice-board posters.",
+      "expected_output": "Uses integer paise + Decimal-only fee_engine/split_engine (omitting Rs 0 legs), Beta/Prod Easebuzz key isolation + 0019 runtime switcher, pt_sync unified sub-orders, dedicated surl/furl + PaymentStatusPage, show_payment_mode lock + mismatch detector, bootstrap-assets.py for DejaVuSans/ONNX, Argon2id HttpOnly+CSRF admin cookies, entry-fee-only official PDF receipts, OnFees 2027 Cobalt/Green UI, and passes onfees-audit.py --track kalpataru with 0 FAIL.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "mode": "build-hybrid",
+      "prompt": "Build a Coaching & Entrance Exam ERP using onfees phd UI (mwg-*) and CBT exam terminal, combined with kalpataru's Easebuzz split-settlement checkout and server-side ONNX photo deduplication.",
+      "expected_output": "Follows SKILL.md Step 3 Safe Hybrid Bridge: single mwg-* token sheet, explicit Rupees<->paise conversion at payment_engine boundary with source_event_key GL bridge, YuNet/FairFace/SigLIP + dual dHash on /photos/upload, and passes onfees-audit.py --track hybrid with 0 FAIL.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "mode": "redesign-ui",
+      "prompt": "Redesign this admin registrations page using the onfees phd mwg-* workbench style so tables work on mobile without horizontal overflow traps and row details open in a native slide-over dossier.",
+      "expected_output": "Applies @container sticky-to-stacked data-col-label table wrapper, native <dialog> right slide-over dossier, :user-invalid forms, 14px control legibility floor, flex-1 min-h-0 scroll body, and preserves existing backend API wiring.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "mode": "audit-codebase",
+      "prompt": "Run an onfees production readiness and postmortem audit on this portal before we go live with Easebuzz.",
+      "expected_output": "Runs scripts/onfees-audit.py (18 gates), checks all 10 Kalpataru + 12 Payment postmortems (mode arbitrage, Beta/Prod key isolation, SURL/FURL route spoofing + '0.00' reverse hash, Rs 0 split leg, webhook vs /verify row lock, entry-fee-only PDF receipt, localhost QR warning), and returns one severity-ranked evidence report citing file:line.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "mode": "build-payments-engine",
+      "prompt": "Use onfees payments to add a full Easebuzz split-settlement payment module with 18% GST convenience fees, Admin Mock/Beta/Production runtime switching, unified PT sub-orders, dedicated SURL/FURL callbacks, PaymentStatusPage, AES-256-GCM bank vault reveal, and a double-entry ledger bridge.",
+      "expected_output": "Loads payments/BLUEPRINT.md + Refs 01-05 + starter packs, implements Decimal ROUND_HALF_UP fee_engine + Option 4-B split_engine, Beta/Prod key isolation + APP_ENV=production lock, pt_sync.py (SUPERSEDED + DUPLICATE_PAID_NEEDS_REFUND), verify_easebuzz_reverse_hash with '0.00' fallback, host-allowlisted redirectToEasebuzzCheckout, PaymentStatusPage with live ?refresh=true polling, 30s auto-hide vault reveal, idempotent source_event_key GL bridge, and passes onfees-audit.py --track payments with 0 FAIL.",
+      "files": []
+    }
+  ]
+}
